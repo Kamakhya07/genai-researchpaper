@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Datasets and model artifacts
+data/
+datasets/
+Potholes_dataset/
+data_splits/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.pdf
+
+# Generated experiment outputs (retain folders with .gitkeep)
+runs/
+results/*
+!results/.gitkeep
+graphs/*
+!graphs/.gitkeep
+predictions/*
+!predictions/.gitkeep
+models/*
+!models/.gitkeep
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary Colab upload bundle
+colab_source_bundle.zip
+
+# Temporary Colab bundle containing video-disjoint split support
+colab_source_bundle_video_split.zip
+colab_source_bundle_munit.zip
+
+# Local exports, logs, and temporary archives
+*.zip
+*.log
+debug.log

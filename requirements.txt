@@ -1,0 +1,7 @@
+# Tested project API target; install a CUDA-enabled PyTorch build separately in Colab if needed.
+ultralytics>=8.2,<9
+numpy>=1.23
+Pillow>=9.0
+matplotlib>=3.7
+PyYAML>=6.0
+jupyter>=1.0
