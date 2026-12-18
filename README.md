@@ -133,29 +133,26 @@ genai-researchpaper/
 ├── requirements.txt
 ├── .gitignore
 ├── notebooks/
-│   ├── pothole_detection.ipynb
-│   ├── rtdetr_baseline_colab.ipynb
-│   ├── rtdetr_video_disjoint_colab.ipynb
-│   ├── next_models_colab.ipynb
-│   └── munit_weather_colab.ipynb
+│   ├── pothole_detection.ipynb        # YOLOv8n training and evaluation
+│   └── rtdetr_baseline_colab.ipynb    # RT-DETR-L training and evaluation
 ├── src/
 │   ├── dataset.py
 │   ├── environment_check.py
 │   ├── prepare_dataset.py
 │   ├── train.py
 │   ├── evaluate.py
-│   ├── predict.py
-│   └── munit/
+│   └── predict.py
 ├── docs/
 │   ├── experimental_results.md
 │   ├── experimental_metrics.csv
 │   ├── model_runbook.md
 │   ├── rtdetr_baseline_colab_guide.md
-│   ├── rtdetr_video_disjoint_colab_guide.md
-│   └── ...
+│   ├── dataset_audit.md
+│   └── dataset_colab_steps.md
 ├── graphs/
 ├── models/
-└── results/
+├── results/
+└── archive/                           # Earlier drafts, MUNIT pilot, and extra notebooks
 ```
 
 Large datasets, model checkpoints, and private credentials are excluded from Git via `.gitignore`.
