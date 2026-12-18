@@ -133,8 +133,9 @@ genai-researchpaper/
 ├── requirements.txt
 ├── .gitignore
 ├── notebooks/
-│   ├── pothole_detection.ipynb        # YOLOv8n training and evaluation
-│   └── rtdetr_baseline_colab.ipynb    # RT-DETR-L training and evaluation
+│   ├── pothole_detection.ipynb              # YOLOv8n training and evaluation
+│   ├── rtdetr_baseline_colab.ipynb          # RT-DETR-L training and evaluation
+│   └── rtdetr_video_disjoint_colab.ipynb    # Video-disjoint experiment notebook
 ├── src/
 │   ├── dataset.py
 │   ├── environment_check.py
@@ -147,6 +148,7 @@ genai-researchpaper/
 │   ├── experimental_metrics.csv
 │   ├── model_runbook.md
 │   ├── rtdetr_baseline_colab_guide.md
+│   ├── rtdetr_video_disjoint_colab_guide.md
 │   ├── dataset_audit.md
 │   └── dataset_colab_steps.md
 ├── graphs/
